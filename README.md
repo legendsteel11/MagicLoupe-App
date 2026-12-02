@@ -1,4 +1,4 @@
-# MagicLoupe v1.0.0
+# MagicLoupe v1.0.1
 
 [한국어 안내](README-ko.md)
 

@@ -1,4 +1,4 @@
-# MagicLoupe v1.0.0
+# MagicLoupe v1.0.1
 
 [English](README.md)
 
